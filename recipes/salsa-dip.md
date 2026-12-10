@@ -1,4 +1,5 @@
 # Smooth tomato salsa
+[Back to recipes](../README.md)
 
 ---
 ## Ingredients
@@ -30,3 +31,5 @@ My stainless steel pan is 24cm so I cook the ingredients in two batches. If you 
 - Place the tomatoes in the pan and cook over a low heat for 5 - 10 minutes until they char and soften.
 - Cool the tomatoes (with ice and chilled water). Drain when cool and remove and seeds and any liquid in the tomatoes (otherwise the salsa will be too watery). Add the tomatoes to the liquidiser and blend until smooth. 
 - Pour into a bowl or jar and chill in the fridge for at least 30 minutes before serving. The salsa will keep for a few days in the fridge.
+
+[Back to recipes](../README.md)

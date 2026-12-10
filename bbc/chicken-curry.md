@@ -1,4 +1,5 @@
 # Chicken Curry
+[Back to recipes](../README.md)
 
 ---
 ## Ingredients
@@ -41,4 +42,6 @@
 - Add the can of chopped tomatoes. Cook for 10 minutes until the tomatoes reduce and darken.
 - Add the chicken cubes to the pan once the tomatoes have thickened to a paste. Cook for 5 minutes to coat the chicken and seal in juices.
 - Pour in the 250ml hot chicken stock and cook for a further 10 minutes until the chicken is cooked through and the sauce has thickened. Add more stock if the sauce is too thick.
+
+[Back to recipes](../README.md)
 

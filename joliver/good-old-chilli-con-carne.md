@@ -1,4 +1,5 @@
 # Jamie Oliver's Chilli con carne
+[Back to recipes](../README.md)
 
 ---
 ## Ingredients
@@ -40,3 +41,6 @@
 - Rince out the tomato tins with 400ml of water and add to the pan.
 - Add the softened vegetables to the pan and mix well. Bring to a gentle simmer and cook for 20 - 30 minutes until the sauce has thickened. Stir occasionally to prevent sticking.
 - Add the drained and rinsed kidney beans and chickpeas to the pan. Mix well and cook for a further 30 - 60 minutes until the sauce has thickened and the beans are heated through. Stir occasionally to prevent sticking.
+
+[Back to recipes](../README.md)
+
